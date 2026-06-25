@@ -1,0 +1,68 @@
+.root {
+    -fx-font-family: "Arial";
+}
+
+.menu-bar {
+    -fx-background-color: #a94f00;
+}
+
+.menu-bar .label {
+    -fx-text-fill: #222222;
+}
+
+.left-panel {
+    -fx-background-color: #bf832d;
+    -fx-padding: 10;
+    -fx-pref-width: 130;
+}
+
+.right-panel {
+    -fx-background-color: #55e600;
+    -fx-padding: 6 6 10 10;
+    -fx-pref-width: 215;
+}
+
+.text-field {
+    -fx-background-radius: 3;
+    -fx-border-color: transparent;
+    -fx-pref-height: 28;
+}
+
+.button {
+    -fx-background-color: #bf832d;
+    -fx-text-fill: black;
+    -fx-font-size: 14px;
+    -fx-background-radius: 8;
+    -fx-pref-height: 45;
+    -fx-max-width: infinity;
+}
+
+.table-view {
+    -fx-background-color: white;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #a9a9a9;
+}
+
+.table-view .column-header {
+    -fx-background-color: #a9a9a9;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: normal;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #c9e8ff;
+}
+
+.bottom-bar {
+    -fx-background-color: #a9a9a9;
+    -fx-pref-height: 30;
+}
